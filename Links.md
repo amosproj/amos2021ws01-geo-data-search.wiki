@@ -3,3 +3,5 @@ Miro Board: https://miro.com/welcomeonboard/alBsUkgxZTdnZTdBMHdsck1sN1JUOHhSbkxY
 Discord:
 https://discord.gg/s47MQtrvcB
 
+AMOS Project schuedule:
+https://docs.google.com/spreadsheets/d/18YlXuPEbJMXZ3kPDnu5BqVUunTuN8WY4zByDCxqMsfw/edit#gid=1345753543
