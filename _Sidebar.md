@@ -3,4 +3,8 @@
 [Wiki Home](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki)
 * [User Documentation](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/User-Documentation)
 * [Design Documentation](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/Design-Documentation)
+    * [Frontend](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/Frontend-Design)
+    * [Backend](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/Backend-Design)
+    * [NLP Component](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/NLP-Component-Design)
+
 * [Build Documentation](https://github.com/oliviadargel/amos2021ws01-geo-data-search/wiki/Build-Documentation)
