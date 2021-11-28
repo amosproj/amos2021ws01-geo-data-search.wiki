@@ -1,0 +1,1 @@
+This page contains a guide on how to build the Geo Data Search Project.
