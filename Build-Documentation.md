@@ -1,1 +1,1 @@
-This page contains a guide on how to build the Geo Data Search Project.
+This page contains a guide on how to build and deploy the Geo Data Search Project.
