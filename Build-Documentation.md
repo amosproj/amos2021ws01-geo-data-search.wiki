@@ -3,7 +3,7 @@ This page contains a guide on how to build and deploy the Geo Data Search Projec
 
 ## Build instructions
 
-## Get API Key for Backend
+### Get API Key for Backend
 1. Get an API key for HERE API
    1. Go to [https://developer.here.com/](https://developer.here.com/)
    2. Register for Freemium option
