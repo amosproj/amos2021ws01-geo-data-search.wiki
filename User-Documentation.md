@@ -1,1 +1,8 @@
-This page gives an overview of how to use the Geo Data Search application after it is built.
+This page gives an overview of how to use the Geo Data Search application after it is built (see [Build Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Build-Documentation)).
+
+1. Open [http://localhost:8080](http://localhost:8080) on your local machine
+2. Insert your query into the search bar (see the Example Queries section below for possible inputs).
+
+
+### Example Queries
+* Wo liegt Berlin?
