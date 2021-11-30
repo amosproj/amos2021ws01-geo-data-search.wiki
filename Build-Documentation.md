@@ -14,9 +14,9 @@ This page contains a guide on how to build and deploy the Geo Data Search Projec
 
 ## General
 #### Running on a local machine
-- install docker: https://docs.docker.com/get-docker/
-- install docker-compose: https://docs.docker.com/compose/install/
-- From this directory, run in your command line: `docker-compose up -d`
+1. install docker: https://docs.docker.com/get-docker/
+2. install docker-compose: https://docs.docker.com/compose/install/
+3. From this directory, run in your command line: `docker-compose up -d`
 - The service will be available under http://localhost:8080
 
 #### Starting a single container
