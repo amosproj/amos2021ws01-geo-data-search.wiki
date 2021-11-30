@@ -1,6 +1,15 @@
 This page contains a guide on how to build and deploy the Geo Data Search Project.
 
+
 ## Build instructions
+
+## Get API Key for Backend
+1. Get an API key for HERE API
+2. Save the key to `src\backend\src\main\resources`
+> Please keep your key on your local machine and make sure that you don't publish it
+
+
+## General
 #### Running on a local machine
 - install docker: https://docs.docker.com/get-docker/
 - install docker-compose: https://docs.docker.com/compose/install/
