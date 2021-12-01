@@ -28,12 +28,12 @@ The Search Entity Model receives a search query as an input and tries to predict
 
 ### Training Model
 #### Data Set
-As we want to have very case specific labels for Named Entity Recognition, we have to generate our own training data instead of taking public data sets.
+As we want to have very case specific labels for Named Entity Recognition (NER), we have to generate our own training data instead of taking public data sets.
 For this, we use [Chatette](https://github.com/SimGus/Chatette). Based on the custom grammar, this tool allows us to generate our dataset which consists of user search queries.
 
 By the use of the natural language processing library [spaCy](https://github.com/explosion/spaCy), we can use one of their german pretrained models (see https://spacy.io/models for more information), to extract locations out of the user query. The advantage of these pretrained models are that they were trained on news or Wikipedia, s.t. they have a good performance on predefined labels like persons or locations.
 
 #### Training
-Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section.
+Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section. We choosed to use our self-trained model for NER tasks only, as the previous mentioned pretrained models by spaCy are trained on a much larger data set than we are able to train. These pretrained models also have 
 
 ### Postprocessing
