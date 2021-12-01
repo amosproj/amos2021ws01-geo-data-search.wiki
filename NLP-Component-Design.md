@@ -15,8 +15,12 @@ In this component, the raw text from the search request is normalized by the fol
 1. Make all letters lowercase.
 2. Lemmatization - converts a word to the base form. E.g., was ⇒ be
 3. Stemming - convert a word to their word stem E.g., playing, plays, played ⇒ play
+
 After that, the pre-cleaned texts are passed into the search entity model.
 ### Search Entity Model
-The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input.  
+[[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/custom_label.png]]
+
+The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input. In the Figure above you can see the visual output of the search entity model. The colored framed words are the search parameters predicted by the model. The word in the right corner of the colored frame indicates the specific class to which the parameter belongs.
+
 ### Training Model
 ### Postprocessing
