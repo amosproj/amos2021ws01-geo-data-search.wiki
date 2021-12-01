@@ -38,5 +38,5 @@ Moreover, spaCy allows to train custom entities by fitting a labeled training da
 ### Postprocessing
 
 <p align="center">
-  <img width="700" height="500" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
+  <img width="960" height="720" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
 </p>
