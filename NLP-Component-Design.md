@@ -36,7 +36,7 @@ By the use of the natural language processing library [spaCy](https://github.com
 Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section. We choosed to use our self-trained model for NER tasks only, as the previous mentioned pretrained models by spaCy are trained on a much larger data set than we are able to train. These pretrained models also have 
 
 ### Postprocessing
-
+After NER has been performed, we iterate over the created tokens, looking for query object, location and and amounts which were specified. Using spaCy, we analyze the word dependencies, matching the token tagged with amount to the corresponding attribute.
 <p align="center">
   <img width="960" height="720" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
 </p>
