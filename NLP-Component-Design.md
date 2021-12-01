@@ -38,7 +38,7 @@ Moreover, spaCy allows to train custom entities by fitting a labeled training da
 ### Postprocessing
 After NER has been performed, we iterate over the created tokens, looking for query object, location and and amounts which were specified. Using spaCy, we analyze the word dependencies, matching the token tagged with amount to the corresponding attribute.
 
-This is a spaCy dependency analysis of the previous example analysis:
+This is a spaCy dependency analysis of the previous example:
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/Spacy%20example%20dependency%20analysis.png)
 
 <p align="center">
