@@ -18,7 +18,13 @@ After that, the pre-cleaned texts are passed into the search entity model.
 ### Search Entity Model
 [[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/custom_label.png]]
 
-The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input. In the Figure above you can see the visual output of the search entity model. The colored framed words are the search parameters predicted by the model. The word in the right corner of the colored frame indicates the specific class to which the parameter belongs.
+The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input. In the figure above, one can see the visual output of the Search Entity Model. The colored framed words are the search parameters predicted by the model, which are called named entities. The word in the right corner of the colored frame indicates the specific class (label) to which the parameter (entity) belongs.
 
 ### Training Model
+#### Data Set
+As we want to have very case specific labels for Named Entity Recognition, we have to generate our own training data instead of taking public data sets.
+For this, we use [Chatette](https://github.com/SimGus/Chatette). Based on the custom grammar, this tool allows us to generate our dataset which consists of user search queries.
+
+By the use of spaCy, we can use one of their models 
+
 ### Postprocessing
