@@ -13,9 +13,10 @@ The NLP Component Provides an API that manages the communication with the backen
 ### Preprocessing
 In this component, the raw text from the search request is normalized by the following operations:
 1. Make all letters lowercase.
-2. Lemmatization - converts a word to the base form. E.g., am, are, is ⇒ be
+2. Lemmatization - converts a word to the base form. E.g., was ⇒ be
 3. Stemming - convert a word to their word stem E.g., playing, plays, played ⇒ play
-
+After that, the pre-cleaned texts are passed into the search entity model.
 ### Search Entity Model
+The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input.  
 ### Training Model
 ### Postprocessing
