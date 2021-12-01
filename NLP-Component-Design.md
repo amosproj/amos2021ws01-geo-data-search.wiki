@@ -1,6 +1,5 @@
 
 # Software Architecture
-![resources](https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720)
 
 ## API
 The NLP Component Provides an API that manages the communication with the backend. The documentation of the API gives you an overview of services the NLP component provides. In this section, we will focus on the core functionality of extracting the search parameter of an user query. After receiving a search request, the input is then analyzed by the NLP Component.
@@ -37,3 +36,6 @@ By the use of the natural language processing library [spaCy](https://github.com
 Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section. We choosed to use our self-trained model for NER tasks only, as the previous mentioned pretrained models by spaCy are trained on a much larger data set than we are able to train. These pretrained models also have 
 
 ### Postprocessing
+
+
+![resources](https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720)
