@@ -6,4 +6,6 @@ This page gives an overview of how to use the Geo Data Search application after 
 
 
 ### Example Queries
-* Wo liegt Berlin?
+> Note: Currently, the result is not shown in Frontend and only locations are extracted, so more examples will follow if more functionality is implemented.
+* Wo liegt Hamburg?
+* Zeige mir Berge in Berlin
