@@ -1,9 +1,6 @@
 # Software Architecture
-
-
-<p align="center">
-  <img width="960" height="720" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
-</p>
+Implementation overview of the NLP component showing the involved modules and their interaction: 
+[[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/nlp_component.png]]
 
 ## API
 The NLP Component Provides an API that manages the communication with the backend. The documentation of the API gives you an overview of services the NLP component provides. In this section, we will focus on the core functionality of extracting the search parameter of an user query. After receiving a search request, the input is then analyzed by the NLP Component.
@@ -25,7 +22,7 @@ After that, the pre-cleaned texts are passed into the Search Entity Model.
 
 
 ## Search Entity Model
-[[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/custom_label.png]]
+[[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/custom_label_v_2.png]]
 
 The Search Entity Model receives a search query as an input and tries to predict the specific search parameters from the input. In the figure above, one can see the visual output of the Search Entity Model. The colored framed words are the search parameters predicted by the model, which are called named entities. The word in the right corner of the colored frame indicates the specific class (label) to which the parameter (entity) belongs.
 
