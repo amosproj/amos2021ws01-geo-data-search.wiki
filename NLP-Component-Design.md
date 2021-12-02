@@ -1,5 +1,9 @@
-
 # Software Architecture
+
+
+<p align="center">
+  <img width="960" height="720" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
+</p>
 
 ## API
 The NLP Component Provides an API that manages the communication with the backend. The documentation of the API gives you an overview of services the NLP component provides. In this section, we will focus on the core functionality of extracting the search parameter of an user query. After receiving a search request, the input is then analyzed by the NLP Component.
@@ -41,6 +45,3 @@ After NER has been performed, we iterate over the created tokens, looking for qu
 This is a spaCy dependency analysis of the previous example:
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/Spacy%20dependency%20analysis.png)
 
-<p align="center">
-  <img width="960" height="720" src="https://docs.google.com/drawings/d/e/2PACX-1vSOosaIgFhMqeanLL7Vn11Stagdl8NUUUF4tH8NKtyU46O0rfTWmaBNJV5N4NgqlmZTGL-yD0eKWc0y/pub?w=960&h=720">
-</p>
