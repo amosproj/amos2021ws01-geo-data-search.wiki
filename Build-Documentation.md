@@ -31,4 +31,13 @@ This page contains a guide on how to build and deploy the Geo Data Search Projec
 - `docker-compose run --rm backend <COMMAND>`
 - `docker-compose run --rm backend pwd`
 - `docker-compose run --rm backend java main/HelloWorldMain.java`
-- `docker-compose run --rm nlp python3 helloTest.py`
+- `docker-compose run --rm nlp python3 [filename].py`
+
+***
+
+## At first execution of NLP Container
+Currently, in the container for the NLP Component a preparation script has to be executed, otherwise the NLP container does not respond.
+1. Open terminal in nlp container
+2. `cd src`
+3. `python main.py`
+4. Restart the nlp container
