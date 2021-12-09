@@ -35,9 +35,17 @@ This page contains a guide on how to build and deploy the Geo Data Search Projec
 
 ***
 
-## At first execution of NLP Container
-Currently, in the container for the NLP Component a preparation script has to be executed, otherwise the NLP container does not respond.
-1. Open terminal in nlp container
-2. `cd src`
-3. `python main.py`
-4. Restart the nlp container
+## Preparing the NLP Component without a Docker container
+The nlp Docker container does the following steps automatically, but if Docker isn't used, a preparation script has to be executed, otherwise the NLP Component does not respond:
+1. Open terminal
+2. `cd src/nlp`
+3. `pip install -r requirements.txt`
+4. `cd src` (Path in poject should then be src/nlp/src)
+5. `python main.py`
+
+These steps should be executed once before the API is then started, if training date were changed or in case to re-train the model
+
+### Start NLP API
+1. Open terminal 
+2. `cd src/nlp/src/api`
+2. `uvicorn main:app`
