@@ -43,7 +43,7 @@ The nlp Docker container does the following steps automatically, but if Docker i
 4. `cd src` (Path in poject should then be src/nlp/src)
 5. `python main.py`
 
-These steps should be executed once before the API is then started, if training date were changed or in case to re-train the model
+These steps should be executed once before the API is then started, if training date were changed or in case to re-train the model.
 
 ### Start NLP API
 1. Open terminal 
