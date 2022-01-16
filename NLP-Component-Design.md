@@ -8,6 +8,8 @@ The NLP Component Provides an API that manages the communication with the backen
 ### API Documentation
 The documentation for the API can be found at [http://127.0.0.1:4000/docs](http://127.0.0.1:4000/docs) if the Docker container "_nlp_" is running.
 
+### API Logs
+Logs are always output to the console. In addition to that there are log files in `src/nlp/src/api/logs` where all requests received and answers given by the NLP component are stored.
 
 ***
 
