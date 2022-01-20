@@ -11,6 +11,10 @@ This page contains a guide on how to build and deploy the Geo Data Search Projec
 2. Save the key to `secrets/here-api-key.txt`
 > Please keep your key on your local machine and make sure that you don't publish it
 
+### Change Log Level for Backend
+1. Open the `backend/src/main/resources/application.properties`
+2. Change the value for the key `logging.level.root`
+> Possible values with respect to importance level -> OFF - FATAL - ERROR - WARN - INFO - DEBUG - TRACE - ALL ([see for more details](https://www.sentinelone.com/blog/logging-levels/))
 
 ## General
 #### Running on a local machine
