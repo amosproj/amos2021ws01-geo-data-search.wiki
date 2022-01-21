@@ -7,6 +7,9 @@ This page gives an overview of how to use the Geo Data Search application after 
 
 
 ### Example Queries
-> Note: Currently, the result is not shown in Frontend and only locations are extracted, so more examples will follow if more functionality is implemented.
-* Wo liegt Hamburg?
+> Note: Currently, the result for routes is not shown in Frontend, but logged in Backend.
 * Zeige mir Berge in Berlin
+* Wie komme ich von Essaouira nach Ourzazate?
+* Plane mir eine Route von Berlin nach Paris mit Stromtankstellen
+* Gibt es hohe Hügel in Garmisch-Partenkirchen
+* Route von Cannes nach Nizza ohne Mautstraßen
