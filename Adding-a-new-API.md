@@ -24,7 +24,7 @@ So now we teached **Backend** how to make a decision for your API given a predef
 Create a client-class for your API managing the actual API-call via the API-specific URL (documented in the API of your choosing) and the mapping into some kind of data structure. **HERE API** for instance is sending us an **JSON** as a **String** which is then mapped into an extra defined data structure via **GSON**. You could use something like this (example):
 ```
 public void handleRequest(NlpQueryResponse nlpQueryResponse, List<ApiResult> result){
-    String jsonResponseAsString = myNewApi.getResponse(nlpQueryResponse);
+    String jsonResponseAsString = myNewApiCaller.getResponse(nlpQueryResponse);
     MyNewDataStructure response = new Gson().fromJson(jsonResponseAsString, MyNewDataStructure.class);
     response.addAllNewResultsToList(result);
 }
