@@ -29,7 +29,7 @@ public void handleRequest(NlpQueryResponse nlpQueryResponse, List<ApiResult> res
     response.addAllNewResultsToList(result);
 }
 ```
-_Hint: `myNewApi.getResponse(query)` and `response.addAllNewResultsToList(List<ApiResult>)` are fictitious methods that should be created by yourself_
+_Hint: `myNewApiCaller.getResponse(query)` and `response.addAllNewResultsToList(List<ApiResult>)` are fictitious methods that should be created by yourself_
 
 To forward the response to Frontend, the result-data-structure must implement the ApiResult-interface and be part of a `List<ApiResult>`:
 ```
