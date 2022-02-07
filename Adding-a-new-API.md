@@ -1,6 +1,6 @@
 _Let's say, we use an API called `NEW_API`. This is how we would add this to our backend:_
 
-First question: When do you want to use this new API? The `NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, take a look here: [Adding a new QUERY_OBJECT](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/)
+First question: When do you want to use this new API? The `NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, take a look here: [Adding a new QUERY_OBJECT](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)
 
 Now define your new API in the enumeration `ApiSelectionHelper.ApiType`:
 ```
