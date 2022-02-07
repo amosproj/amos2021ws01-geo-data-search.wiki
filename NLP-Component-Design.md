@@ -39,8 +39,9 @@ By the use of the natural language processing library [spaCy](https://github.com
 Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section. We choosed to use our self-trained model for NER tasks only, as the previous mentioned pretrained models by spaCy are trained on a much larger data set than we are able to train. These pretrained models also have other features which we use for postprocessing.
 
 ### Postprocessing
-After NER has been performed, we iterate over the created tokens, looking for query object, location and and amounts which were specified. Using spaCy, we analyze the word dependencies, matching the token tagged with amount to the corresponding attribute.
+After NER has been performed, we iterate over the created tokens, looking for query object and and amounts which were specified. Amount tokens are compared with adjacent amount tokens, which allows missing information to be added if the tokens are compatible.
 
-This is a spaCy dependency analysis of the previous example:
-![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/Spacy%20dependency%20analysis.png)
+
+This is an example of our nlp postprocessing:
+![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/nlp_postprocessing.png)
 
