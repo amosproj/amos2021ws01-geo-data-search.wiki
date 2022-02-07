@@ -8,3 +8,4 @@
     * [NLP Component](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/NLP-Component-Design)
 
 * [Build Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Build-Documentation)
+* [New API addition](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/New-API-addition-and-API-Choice)
