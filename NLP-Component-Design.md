@@ -45,3 +45,7 @@ After NER has been performed, we iterate over the created tokens, looking for qu
 This is an example of our nlp postprocessing:
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/nlp_postprocessing.png)
 
+### Recognizing Features(e.g. toll roads and charging stations)
+
+Problem Definition: Recognize if the user wants a specific feature as part of the query.  
+In general, the type of features is binary. So in the end we want to know if the feature is queried by the user or not.    
