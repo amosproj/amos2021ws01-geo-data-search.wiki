@@ -9,4 +9,4 @@
 
 * [Build Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Build-Documentation)
 * [New API addition](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/New-API-addition-and-API-Choice)
-    * [Adding a new QUERY_OBJECT]()
+    * [Adding a new QUERY_OBJECT](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)
