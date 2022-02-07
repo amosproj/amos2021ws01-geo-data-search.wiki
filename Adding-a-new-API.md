@@ -8,13 +8,13 @@ public enum ApiType {
     OSM_API, HERE_API, NEW_API
 }
 ```
-Also add a new switch-case in the same class in this method (use your new query_object or one of the already existing ones):
+Also add a new switch-case in the same class in this method (QUERY_OBJECT_ROUTE, QUERY_OBJECT_ELEVATION, QUERY_OBJECT_PLACE or a new one):
 ```
 ApiType getApiPreference(NlpQueryResponse nlpQueryResponse){
     String queryObject = nlpQueryResponse.getQueryObject();
     switch (queryObject) {
         case ....
-        case NlpQueryResponse.QUERY_OBJECT_NEW: // if you use a new query_object
+        case NlpQueryResponse.QUERY_OBJECT_...:
             return ApiType.NEW_API;
         case ....
     ...
