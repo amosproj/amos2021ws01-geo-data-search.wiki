@@ -1,31 +1,35 @@
-_Let's say, we use an API called `NEW_API`. This is how we would add this to our backend:_
+Let's say, we use a new API called `NEW_API`. This is how we would add this to our **Backend:**
 
-First question: When do you want to use this new API? The `NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, take a look here: [Adding a new QUERY_OBJECT](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)
+First question: When do you want to use this new API? The `data.http.NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, take a look here: [Adding a new QUERY_OBJECT](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)
 
-Now define your new API in the enumeration `ApiSelectionHelper.ApiType`:
+Now define your new API in the enumeration `helpers.ApiSelectionHelper.ApiType`:
 ```
 public enum ApiType {
     OSM_API, HERE_API, NEW_API
 }
 ```
-Also add a new switch-case in the same class in this method (QUERY_OBJECT_ROUTE, QUERY_OBJECT_ELEVATION, QUERY_OBJECT_PLACE or a new one):
+Also add a new switch-case in the same class in this method (`QUERY_OBJECT_ROUTE`, `QUERY_OBJECT_ELEVATION`, `QUERY_OBJECT_PLACE` or a new one):
 ```
 ApiType getApiPreference(NlpQueryResponse nlpQueryResponse){
     String queryObject = nlpQueryResponse.getQueryObject();
     switch (queryObject) {
         case ....
-        case NlpQueryResponse.QUERY_OBJECT_...:
+        case NlpQueryResponse.QUERY_OBJECT...:
             return ApiType.NEW_API;
         case ....
     ...
 }
 ```
-So we teached backend how to make a decision for your API given a predefined `query_object`. It is time to start the API call.
-Create a client-class for your API managing the actual API-call via the API-specific query (documented in the API of your choosing) and the mapping into some kind of data structure. HERE API for instance, is sending us an JSON as a String which is then mapped into an extra defined data structure via GSON. You can use something like this:
+So now we teached **Backend** how to make a decision for your API given a predefined `query_object`. It is time to start the API call.
+Create a client-class for your API managing the actual API-call via the API-specific URL (documented in the API of your choosing) and the mapping into some kind of data structure. **HERE API** for instance is sending us an **JSON** as a **String** which is then mapped into an extra defined data structure via **GSON**. You could use something like this (example):
+```
+String jsonResponseAsString = myNewApi.getResponse(query);
+MyNewDataStructure response = new Gson().fromJson(jsonResponseAsString, MyNewDataStructure.class);
+List<ApiResult> results = response.getResultsAsList();
+```
+_Hint: `myNewApi.getResponse(query)` and `response.getResultsAsList()` are fictitious methods that should be created by yourself_
 
-`MyNewDataStructure response = new Gson().fromJson(jsonResponseAsString, MyNewDataStructure.class);`
-
-To forward the response to Frontend, the result-data-structure must implement the ApiResult-interface:
+To forward the response to Frontend, the result-data-structure must implement the ApiResult-interface and be part of a `List<ApiResult>`:
 ```
 public interface ApiResult {
     String getType();
@@ -38,14 +42,14 @@ public interface ApiResult {
     String getApi();
 }
 ```
-Your result or results should be added to a List<ApiResult>. Now add your API-client-class to the FrontendController-constructor and also forward it to the ApiController in there:
+Now add your own API-client-class to the constructor of `controllers.FrontendController` and also forward it to the `controllers.ApiController` in there:
 ```
 public FrontendController(NlpClient nlpClient, OsmApiClient osmApiClient, HereApiRestService hereApiRestService, MyNewApi myNewApi) {
     this.nlpClient = nlpClient;
     this.apiController = new ApiController(osmApiClient, hereApiRestService, myNewApi);
 }
 ```
-In the ApiController-class, edit the constructor and add a new if-else-condition in this method:
+In `controllers.ApiController`, edit the constructor and add a new if-else-condition in this method:
 ```
 private final MyNewApi myNewApi;
 
