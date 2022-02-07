@@ -42,5 +42,5 @@ Moreover, spaCy allows to train custom entities by fitting a labeled training da
 After NER has been performed, we iterate over the created tokens, looking for query object and and amounts which were specified. Amount tokens are compared with adjacent amount tokens, which allows missing information to be added if the tokens are compatible.
 
 
-This is an example of our nlp postprocessing:
+This is an example of our NLP Postprocessing:
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/nlp_postprocessing.png)
