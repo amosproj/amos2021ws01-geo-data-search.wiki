@@ -1,10 +1,6 @@
 _Let's say, we use an API called `NEW_API`. This is how we would add this to our backend:_
 
-First question: When do you want to use this new API? The `NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, define a new `query_object` in `NlpQueryResponse`:
-
-`public static final String QUERY_OBJECT_NEW = "example_query_object";`
-
-**IMPORTANT:** This assumes that the NLP already recognizes such an query_object and responds with `query_object = example_query_object` in this case.
+First question: When do you want to use this new API? The `NlpQueryResponse` is currently defined for three different types of `query_object`: **route**, **place** and **elevation**. If you want to use your new API for one of those three types of query, you can proceed with the next step _ApiType_. Otherwise, take a look here: [API choice]()
 
 Now define your new API in the enumeration `ApiSelectionHelper.ApiType`:
 ```
