@@ -37,4 +37,4 @@ We have implemented a method, which will decide on which API to use based on the
         }
     }
 
-In case you want an own API to be selected, please take a look into this documentation: [New API addition and API Choice](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/New-API-addition-and-API-Choice).
+In case you want an own API to be selected, please take a look into this documentation: [Adding a new API](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-API).
