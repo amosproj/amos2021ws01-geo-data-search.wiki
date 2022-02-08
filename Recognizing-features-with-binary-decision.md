@@ -9,7 +9,7 @@ Besides the query object, location, and other attributes, our system is able to 
 ## Adding new Features
 
 Using charging stations as an example, this section shows how to add a new feature to the system. 
-First of all, a list of words is needed, its entries correspond to the same meaning as charging stations. In our implementation, the list is named "charging_stations" and contains the following words: "charging", "ladestation", "etankstelle", "ladesäule", "stromtankstelle". This list needs to be added as an alias to `src/nlp/src/models/data/chatette-slots/aliases.chatette`:
+First of all, a list of words is needed, its entries correspond to the same meaning as charging stations. In our implementation, the list is named "charging_station" and contains the following words: "charging", "ladestation", "etankstelle", "ladesäule", "stromtankstelle". This list needs to be added as an alias to `src/nlp/src/models/data/chatette-slots/aliases.chatette`:
 ```
 ~[charging_station]
     charging
