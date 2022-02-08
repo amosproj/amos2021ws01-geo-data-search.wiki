@@ -8,4 +8,28 @@ Besides the query object, location, and other attributes, our system is able to 
 
 ## Adding new Features
 
-Using charging stations as an example this section shows how to add a new feature to the system. First of all, a list of words is needed, its entries correspond to the same meaning as charging stations. In our implementation, the list contains the following words: "charging", "ladestation", "etankstelle", "ladesäule", "stromtankstelle".  
+Using charging stations as an example this section shows how to add a new feature to the system. 
+First of all, a list of words is needed, its entries correspond to the same meaning as charging stations. In our implementation, the list contains the following words: "charging", "ladestation", "etankstelle", "ladesäule", "stromtankstelle". This list needs to be added as alias to `./src/nlp/src/models/data/chatette-slots/aliases.chatette` 
+
+The next steps need to be done in `/home/nebi/Master/amos2021ws01-geo-data-search/src/nlp/src/api/string_interpreter.py`. There the Query class gets a new attribute where the result is saved. 
+
+The synonyms are fetched from the .chattete file we added before via the `get_alias_synonyms()` function and saved in an array:
+
+```python
+charging_station_synonyms = get_alias_synonyms(title="charging_station")["charging_station"]
+```
+In a further step, the synonyms list is added to the `check_feature()` function:  
+```python
+feature_synonyms = []
+# get the specific synonyms list
+if feature == "charging_station":
+   feature_synonyms = charging_station_synonyms       <--- add here 
+elif feature == "toll_road":
+   feature_synonyms = toll_road_synonyms
+```
+
+The last step is to call the previous adapted function in the `get_query()` function, check the result and save it in the query attribute we added in the first step:
+```python
+if check_feature(ner_tokens, "charging_station"):
+   result.route_attributes.charging_stations = True
+```
