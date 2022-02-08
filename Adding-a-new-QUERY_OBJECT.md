@@ -7,7 +7,7 @@ First: Adjust the **NLP** and make sure, the new _query_object_ will be forwarde
 Second: Adjust the Backend:
 
 Define a new field `query_object` in `data.http.NlpQueryResponse`:
-```
+```Java
 public class NlpQueryResponse{
 
     public static final String QUERY_OBJECT_NEW = "example_query_object";
@@ -20,7 +20,7 @@ public class NlpQueryResponse{
 You also have to adjust which API should be used when receiving such an _query_object_ from **NLP**. Take a look into the `helpers.ApiSelectionHelper`:
 
 We have implemented a method, which will decide on which API to use based on the type of query entered by the user:
-
+```Java
     public static ApiType getApiPreference(NlpQueryResponse nlpQueryResponse) throws UnknownQueryObjectException {
         String queryObject = nlpQueryResponse.getQueryObject();
         switch (queryObject) {
@@ -36,5 +36,6 @@ We have implemented a method, which will decide on which API to use based on the
                 throw new UnknownQueryObjectException("Query object \"" + queryObject + "\" is unknown! No decision possible, on which API to use!");
         }
     }
+```
 
 In case you want an own API to be selected, please take a look into this documentation: [Adding a new API](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-API).
