@@ -11,7 +11,7 @@ Besides the query object, location, and other attributes, our system is able to 
 Using charging stations as an example this section shows how to add a new feature to the system. 
 First of all, a list of words is needed, its entries correspond to the same meaning as charging stations. In our implementation, the list contains the following words: "charging", "ladestation", "etankstelle", "ladesäule", "stromtankstelle". This list needs to be added as an alias to `./src/nlp/src/models/data/chatette-slots/aliases.chatette` 
 
-The next steps need to be done in `/home/nebi/Master/amos2021ws01-geo-data-search/src/nlp/src/api/string_interpreter.py`. There, the Query class gets a new attribute where the result is saved. 
+The next steps need to be done in `src/nlp/src/api/string_interpreter.py`. There, the Query class gets a new attribute where the result is saved. 
 
 The synonyms are fetched from the .chattete file we added before via the `get_alias_synonyms()` function and saved in an array:
 
