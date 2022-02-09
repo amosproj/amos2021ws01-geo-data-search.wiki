@@ -6,7 +6,7 @@ What do we need a _query_object_ for? The **NLP** evaluates the query that the u
 
 Second: Adjust the Backend:
 
-Define a new field `query_object` in `data.http.NlpQueryResponse`:
+Define a new field `query_object` in `backend.responses.NlpQueryResponse`:
 ```Java
 public class NlpQueryResponse{
 
