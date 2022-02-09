@@ -7,8 +7,7 @@ This page gives an overview of how to use the Geo Data Search application after 
 
 
 ### Example Queries
-> Note: Currently, the result for routes is not shown in Frontend, but logged in Backend.
-* Zeige mir Berge in Berlin mit einer 
+* Zeige mir Berge in Berlin mit einer Höhe von maximal 100 m
 * Wie komme ich von Essaouira nach Ourzazate?
 * Plane mir eine Route von Berlin nach Paris mit Stromtankstellen
 * Gibt es hohe Hügel in Garmisch-Partenkirchen
@@ -16,7 +15,8 @@ This page gives an overview of how to use the Geo Data Search application after 
 
 ### Tips for better results
 #### General
-- Check input for spelling errors (even capitalization or lower case of the first letter of a word can have an impact) 
+- Check input for spelling errors (even capitalization or lower case of the first letter of a word can have an impact)
+- see [list with known bugs](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Known-Bugs) to bypass some errors
 
 #### Lengths and Heights
 - For length specifications, it must be defined whether a length specification describes a length or a height, e.g.
