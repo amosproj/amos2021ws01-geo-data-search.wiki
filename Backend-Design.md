@@ -3,6 +3,7 @@ Overview:
     * [User queries](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#user-queries)
     * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request)
     * [KML-file request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-request)
+    * [Graphical illustration](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#grapihcal-illustration)
 * [Error Handling](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#error-handling)
 * [Adding new API's](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#adding-new-apis)
 * [Adding new query_objects](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#adding-new-query_objects)
