@@ -14,8 +14,8 @@ Overview:
 
 ### API's
 Based on what the user is searching for, we use two different type of **API's** to fulfill the request:
-* **OpenStreetMap** (OSM) for places and elevations
-* **HERE** for routing
+* **OpenStreetMap** (OSM) for _places_ and _elevations_
+* **HERE** for _routing_
 
 The **NLP** is responsible for analyzing the user-query and informing the **BACKEND** what type of query we are dealing with. This kind of information is stored in the query_object and for now, we use the values "place", "elevation" and "route". The **BACKEND** then decides via the `backend.helpers.ApiSelectionHelper`, for what `query_object` which **API** should be used.
 
