@@ -77,4 +77,4 @@ public List<ApiResult> querySearch(NlpQueryResponse nlpQueryResponse){
 ```
 The `List<ApiResult> result` shall contain all of your results. It will then be forwarded to Frontend. You are done. Just in case you modified the `ApiResult`, make sure to make changes in both `ResultResponse.toString()`-methods and in the `KML` class for proper KML-File generation and saving.
 
-A little advice at the end: The `data.http.NlpQueryResponse` contains all relevant data of the query entered by the user. Your MyNewApi-class should build the proper API-calling-URL (as documented in the API itself) from the informations given in the `data.http.NlpQueryResponse`.
+A little advice at the end: The `NlpQueryResponse` contains all relevant data of the query entered by the user. Your MyNewApi-class should build the proper API-calling-URL (as documented in the API itself) from the informations given in the `NlpQueryResponse`.
