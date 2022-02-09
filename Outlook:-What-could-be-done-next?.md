@@ -15,9 +15,9 @@
 - extract coordinates from user query and be able to send them to external APIs
 - be able to search for "Straßensegmente" (maybe add new query_object for that task, see [Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT) for that) and request external API
 - extract minimum/maximum gradient of a route from the user request and implement the logic in Backend
-- split `query_object` "place" into more specific query_objects
+- split `query_object` "place" into more specific query_objects (see [Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT))
 - handle input "Berlin, Deutschland" as one location
-- NLP or Backend: log activities: which features are used most often?
+- NLP _or_ Backend: log activities: which features are used most often?
 
 ## NLP Component
 - provide suggestions to the user if the exactly query is not supported or can not be extracted (e.g. typos or suggestions for improvement of the user query) (This needs adjustment at least in Frontend)
