@@ -1,7 +1,7 @@
 ## General
 - Find user location and be able to us it as default (start/end) location
 - Choose coordinate on map as (start/end) location
-- add possibility to make the user input via voice in Frontend, add Speech-To-Text to NLP (or add a new component that makes STT before making NLP) 
+- add possibility to make the user input via voice in Frontend, add Speech-To-Text to NLP (or add a new component that makes STT before making NLP) ([#21](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/21))
 - in addition to the KML file, add link to see results in another application like HERE or Google Maps
 
 ## Backend and Frontend
@@ -10,7 +10,7 @@
 - prioritize result list
 
 ## NLP Component and Backend
-- extract curve attributes from user request and implement logic for requesting APIs (see [#212](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/212))
+- extract curve attributes from user request ([#241](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/241)) and implement logic for requesting APIs (see [#212](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/212)) ([#180](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/180))
 - extract speed limits from user query and implement logic for requesting APIs
 - extract coordinates from user query and be able to send them to external APIs
 - be able to search for "Straßensegmente" (maybe add new query_object for that task, see [Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT) for that) and request external API
@@ -30,6 +30,7 @@
 - Refactoring (to add external APIs more easily)
 - make config file for electric vehicles to specify specs, e.g. connector type (see [Backend Documentation for HERE API](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/HERE-API-Specifics#charging-stations-along-the-route)) 
 - specify which car is used to provide the best suitable routes, because for some routes only trucks have to pay and not every charging station suits for all types of electric cars
+- output a readable error message if an API key is unauthorized [#234](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/234)
 
 ## Frontend
 - show more informative errors
