@@ -43,6 +43,18 @@ As mentioned before, the pretrained model is able to label location which we can
 
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/route_query_pretrained_model.png)
 
+So an additional logic is needed that specifies the type of the location. Therefore we added two new entities to our model, namely "end_location" which describes the destination and "start_location" which describes the starting point. We adapted our training data in a way that we labeled the specific location type in the route queries. After we trained our model, we noticed that our set of real locations(limited to 100 locations) in the training data is not enough to label unseen locations. So we proceeded as follows:
+1. We replaced the locations in the training data with a fixed string, we used the string "location".
+2. The string was labeled with the location type
+ 
+![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/route_query_locations_replaced.png)
+
+3. The model was then trained with the new training data set 
+4. For the prediction of a query the locations need to be found by the pretrained model and then replaced with the string "location"  
+5. After the location type is predicted we replace the locations from the original query:
+
+![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/route_query.png)
+
 ### Postprocessing
 After NER has been performed, we iterate over the created tokens, looking for query object and and amounts which were specified. Amount tokens are compared with adjacent amount tokens, which allows missing information to be added if the tokens are compatible.
 
