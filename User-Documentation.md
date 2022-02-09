@@ -8,13 +8,16 @@ This page gives an overview of how to use the Geo Data Search application after 
 
 ### Example Queries
 > Note: Currently, the result for routes is not shown in Frontend, but logged in Backend.
-* Zeige mir Berge in Berlin
+* Zeige mir Berge in Berlin mit einer 
 * Wie komme ich von Essaouira nach Ourzazate?
 * Plane mir eine Route von Berlin nach Paris mit Stromtankstellen
 * Gibt es hohe Hügel in Garmisch-Partenkirchen
 * Route von Cannes nach Nizza ohne Mautstraßen
 
 ### Tips for better results
+#### General
+- Check input for spelling errors (even capitalization or lower case of the first letter of a word can have an impact) 
+
 #### Lengths and Heights
 - For length specifications, it must be defined whether a length specification describes a length or a height, e.g.
     - for heights: `...mit einer Höhe von mindestens 500m` , `...mit einer Lage über 1000m`
