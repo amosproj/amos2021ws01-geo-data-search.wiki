@@ -10,7 +10,8 @@ Overview:
 
 ## General Backend Architecture
 
-### User queries from **FRONTEND** to **BACKEND** via `.../backend/user_query?query="..."`
+### User queries
+URL = `.../backend/user_query?query="..."`
 1. The **BACKEND** receives the _query_ as `String` from **FRONTEND**.
 2. This _query_ is prepared and then sent to **NLP** via the `NlpClient`.
 3. We receive an JSON as `String` in return and map this into a `NlpQueryResponse`.
@@ -21,12 +22,14 @@ Overview:
 8. The **BACKEND** will now generate a **KML-file** containing this results and store them in `app/kml_files`. Also we will add the name of the generated file to the `ResultResponse` for later downloading.
 9. We answer the **FRONTEND** by sending the `ResultResponse`.
 
-### Version request from **FRONTEND** to **BACKEND** via `.../backend/version`
+### Version request
+URL = `.../backend/version`
 1. The **BACKEND** receives the request from **FRONTEND**.
 2. We call the **NLP** via the `NlpClient` for the current **NLP-version**.
 3. We send both versions (form **BACKEND** and **NLP**) as `VersionResponse` back to **FRONTEND**.
 
-### KML-file-Download request from **FRONTEND** to **BACKEND** via `.../backend/kml?filename="..."`
+### KML-file request
+URL = `.../backend/kml?filename="..."`
 1. The **BACKEND** receives the request from **FRONTEND**.
 2. We search for the requested file and sent it as `ResponseEntity<ByteArrayResource>` back to **FRONTEND**.
 
