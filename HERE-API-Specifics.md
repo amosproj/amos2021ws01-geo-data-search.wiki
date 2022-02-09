@@ -10,7 +10,7 @@ We use the **HERE API** exclusively for routing (`NlpQueryResponse.queryObject="
     * we do not support the current GPS-position of the user, so we assume a certain location in Berlin (Germany) to be the current position of the user
     * This will result in the search for **a simple route from 'location in Berlin' to B**
 * **A simple route from A to B with/without attribute/s**
-    * This attributes could be:
+    * These attributes could be:
         * charging stations along the route _(default: no stations)_
         * avoiding toll roads _(default: no avoiding)_
     * The user can use one or both at the same time
