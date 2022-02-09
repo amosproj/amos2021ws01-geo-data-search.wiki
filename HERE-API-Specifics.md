@@ -23,7 +23,7 @@ We use the **HERE API** exclusively for routing (`NlpQueryResponse.queryObject="
 
 ## Charging Stations along the route
 
-The HERE API needs much more informations to calculate the proper search for a route with charging stations along. We have preset a lot of requested electric-car-values in `backend.data.here.HereRoutingAttributes`:
+The HERE API needs much more informations to calculate the proper search for a route with charging stations along. We have preset a lot of requested electric-car-values in `backend.api.here.HereRoutingAttributes`:
 * connectorTypes = iec62196Type2Combo
 * freeFlowSpeedTable = 0,0.239,27,0.239,45,0.259,60,0.196,75,0.207,90,0.238,100,0.26,110,0.296,120,0.337,130,0.351,250,0.351
 * trafficSpeedTable = 0,0.349,27,0.319,45,0.329,60,0.266,75,0.287,90,0.318,100,0.33,110,0.335,120,0.35,130,0.36,250,0.36 DELIMITER +
