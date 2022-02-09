@@ -1,7 +1,9 @@
-# Backend
 Overview:
 * [General Backend Architecture](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/#general-backend-architecture)
-** [General Backend Architecture](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/#general-backend-architecture)
+    * [User queries](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#user-queries-from-frontend-to-backend-via-backenduser_queryquery)
+    * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request-from-frontend-to-backend-via-backendversion)
+    * [KML-file-Download](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-download-request-from-frontend-to-backend-via-backendkmlfilename)
+* [Error Handling](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#error-handling)
 
 ## General Backend Architecture
 
@@ -28,4 +30,18 @@ Overview:
 ### Grapihcal illustration:
 [[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/backend_architecture.png]]
 
-
+## Error Handling
+When dealing with an internal error, the BACKEND will send an ErrorResponse (as JSON) to FRONTEND containing an Error:
+```Java
+public class Error {
+    final String type;
+    final String message;
+    final String trace;
+}
+```
+The Backend has several types of Error to be logged out and send to Frontend:
+* **UnknownQueryObjectException** When the `query_object` in `NlpQueryResponse` coming from **NLP** is not defined.
+* **NoPreferredApiFoundException** When based on the `NlpQueryResponse` selected **API** by the `ApiSelectionHelper` is not defined.
+* **LocationNotFoundException** When `query_object="route"` but the **HERE API** cannot find any location defined in the `NlpQueryResponse.RouteAttributes` as `location_start` or `location_end`.
+* **MissingLocationException** When `query_object="route"` but we could not extract from `NlpQueryResponse.RouteAttributes` which location to use for the destination of the route.
+* **InvalidCalculationRequest** When the user is not searching for a specific route (A to B) but for a random calculated route with a minimum/maximum length. If the requested maximum route length is smaller than the requested minimum route length, this exception will be thrown. Also when we could not calculate a requested random route. If this happens to often, please consider to increase `RouteAttributesCalculator.MAX_RECURSIONS` and/or `RouteAttributesCalculator.MAX_RANDOM_POINTS_PER_DISTANCE`. This will expand the amount of calculations to try before throwing this exception.
