@@ -45,10 +45,10 @@ We will search for random points in the requested distance 360° from the start 
 * When the search fails several times, we will increase/decrease the requested route length and try again
 * If you want to modify the amount of attempts before increasing/decreasing the length, please modify this field: 
 ```Java
-backend.data.here.RouteAttributesCalculator.MAX_RANDOM_POINTS_PER_DISTANCE= 3
+backend.api.here.RouteAttributesCalculator.MAX_RANDOM_POINTS_PER_DISTANCE= 3
 ```
 * The requested length will be edited a several times before throwing an InvalidCalculationRequest
 * To delay this exception please modify this field:
 ```Java
-backend.data.here.RouteAttributesCalculator.MAX_RECURSIONS = 6
+backend.api.here.RouteAttributesCalculator.MAX_RECURSIONS = 6
 ```
