@@ -45,7 +45,7 @@ As mentioned before, the pretrained model is able to label location which we can
 
 So an additional logic is needed that specifies the type of the location. Therefore we added two new entities to our model, namely "end_location" which describes the destination and "start_location" which describes the starting point. We adapted our training data in a way that we labeled the specific location type in the route queries. After we trained our model, we noticed that our set of real locations(limited to 100 locations) in the training data is not enough to label unseen locations. So we proceeded as follows:
 1. We replaced the locations in the training data with a fixed string, we used the string "location".
-2. The string was labeled with the location type
+2. The string was labeled with the location type:
  
 ![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/route_query_locations_replaced.png)
 
