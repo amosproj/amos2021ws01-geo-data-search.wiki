@@ -4,6 +4,9 @@ Overview:
     * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request-from-frontend-to-backend-via-backendversion)
     * [KML-file-Download](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-download-request-from-frontend-to-backend-via-backendkmlfilename)
 * [Error Handling](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#error-handling)
+* [Adding new API's]
+* [Adding new query_objects]
+
 
 ## General Backend Architecture
 
@@ -45,3 +48,9 @@ The Backend has several types of Error to be logged out and send to Frontend:
 * **LocationNotFoundException** When `query_object="route"` but the **HERE API** cannot find any location defined in the `NlpQueryResponse.RouteAttributes` as `location_start` or `location_end`.
 * **MissingLocationException** When `query_object="route"` but we could not extract from `NlpQueryResponse.RouteAttributes` which location to use for the destination of the route.
 * **InvalidCalculationRequest** When the user is not searching for a specific route (A to B) but for a random calculated route with a minimum/maximum length. If the requested maximum route length is smaller than the requested minimum route length, this exception will be thrown. Also when we could not calculate a requested random route. If this happens to often, please consider to increase `RouteAttributesCalculator.MAX_RECURSIONS` and/or `RouteAttributesCalculator.MAX_RANDOM_POINTS_PER_DISTANCE`. This will expand the amount of calculations to try before throwing this exception.
+
+## Adding new API's
+If you want to add a new API to the Backend, please take a look here: [Adding a new API](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-API)
+
+## Adding new API's
+If you want to add a new query_object ("type of user query" or "what the user actually wants"), please take a look here: [Adding a new query object](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)
