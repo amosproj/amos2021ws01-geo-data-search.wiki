@@ -15,4 +15,4 @@
     * [add a new query_object](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT)?
     * [recognize new features with binary decision (NLP)](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Recognizing-features-with-binary-decision)?
 
-* [Outlook](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Outlook---What-could-be-done-next%3F)
+* [Outlook: What could be done next?](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Outlook:-What-could-be-done-next%3F)
