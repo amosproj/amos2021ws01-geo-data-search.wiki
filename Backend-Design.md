@@ -1,5 +1,9 @@
 Summary:
 
+
+[[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/backend_architecture.png]]
+
+
 1. The BACKEND receives a first query from FRONTEND.
 2. This query will be send directly unmodified to the NLP.
 3. The NLP responds with a JSON file which will be mapped into a predefined data structure holding all necessary informations out of the query.
