@@ -1,8 +1,8 @@
 Overview:
 * [General Backend Architecture](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/#general-backend-architecture)
-    * [User queries](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#user-queries-from-frontend-to-backend-via-backenduser_queryquery)
-    * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request-from-frontend-to-backend-via-backendversion)
-    * [KML-file-Download](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-download-request-from-frontend-to-backend-via-backendkmlfilename)
+    * [User queries](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#user-queries)
+    * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request)
+    * [KML-file request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-request)
 * [Error Handling](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#error-handling)
 * [Adding new API's](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#adding-new-apis)
 * [Adding new query_objects](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#adding-new-query_objects)
