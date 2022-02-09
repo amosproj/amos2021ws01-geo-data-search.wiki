@@ -1,15 +1,26 @@
-Summary:
+## General Backend Architecture
 
+### User queries from **FRONTEND** to **BACKEND** via `.../backend/user_query?query="..."`
+1. The **BACKEND** receives the _query_ as `String` from **FRONTEND**.
+2. This _query_ is prepared and then sent to **NLP** via the `NlpClient`.
+3. We receive an JSON as `String` in return and map this into a `NlpQueryResponse`.
+4. The response is sent further to the `ApiController` which calls the `ApiSelectionHelper`.
+5. Depending on the value of the key `query_object` in the `NlPQueryResponse` it will decide, which **API** to call.
+6. After that decision, we will build the **API-Call-URL** from the given `NlpQueryResponse` and call the **API**. For further details regarding the **API-calls**, please take a look here: **XXXXXXXXXXXXX**.
+7. All **API-responses** will be of type `ApiResult` and stored as a `List<ApiResult>` in `ResultResponse`.
+8. The **BACKEND** will now generate a **KML-file** containing this results and store them in `app/kml_files`. Also we will add the name of the generated file to the `ResultResponse` for later downloading.
+9. We answer the **FRONTEND** by sending the `ResultResponse`.
 
+### Version request from **FRONTEND** to **BACKEND** via `.../backend/version`
+1. The **BACKEND** receives the request from **FRONTEND**.
+2. We call the **NLP** via the `NlpClient` for the current **NLP-version**.
+3. We send both versions (form **BACKEND** and **NLP**) as `VersionResponse` back to **FRONTEND**.
+
+### KML-file-Download request from **FRONTEND** to **BACKEND** via `.../backend/kml?filename="..."`
+1. The **BACKEND** receives the request from **FRONTEND**.
+2. We search for the requested file and sent it as `ResponseEntity<ByteArrayResource>` back to **FRONTEND**.
+
+### Grapihcal illustration:
 [[https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/backend_architecture.png]]
 
 
-1. The BACKEND receives a first query from FRONTEND.
-2. This query will be send directly unmodified to the NLP.
-3. The NLP responds with a JSON file which will be mapped into a predefined data structure holding all necessary informations out of the query.
-4. From this point on it will be the task of the BACKEND to use this data structure in order to achieve satisfactory results for the user in the queried databases. For this we are (as of today) addressing two APIs: OpenStreetMap and HERE.
-5. When the query contains the wish for routing, the HERE API will be chosen. Otherwise we use OSM API.
-> 5.1. Routing can be specified further: Charging Stations along the way or the avoidance of toll roads.
-6. The chosen API sends us a response as JSON, which in turn is mapped in a data structure specially defined for this API.
-7. The data is then prepared for the FRONTEND and forwarded to it.
-7.1. When Routing including charging stations was chosen, the Frontend will receive the locations of all selected charging stations along the way.
