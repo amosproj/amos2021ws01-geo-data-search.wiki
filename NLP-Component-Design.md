@@ -38,6 +38,11 @@ By the use of the natural language processing library [spaCy](https://github.com
 #### Training
 Moreover, spaCy allows to train custom entities by fitting a labeled training data set which we described in the Data Set section. We choosed to use our self-trained model for NER tasks only, as the previous mentioned pretrained models by spaCy are trained on a much larger data set than we are able to train. These pretrained models also have other features which we use for postprocessing.
 
+#### Train Location Type for Routes  
+As mentioned before, the pretrained model is able to label location which we can use for queries where a user is looking for places or elevations in a specific region. It appears quite differently if a user is looking for a route where start and destination are specified within the query. The predefined model can not differentiate between the type of location and give us the following output:
+
+![](https://github.com/amosproj/amos2021ws01-geo-data-search/blob/main/Documentation/images/route_query_pretrained_model.png)
+
 ### Postprocessing
 After NER has been performed, we iterate over the created tokens, looking for query object and and amounts which were specified. Amount tokens are compared with adjacent amount tokens, which allows missing information to be added if the tokens are compatible.
 
