@@ -2,7 +2,7 @@ This little documentation will help you to define a new _query_object_ in the **
 
 What do we need a _query_object_ for? The **NLP** evaluates the query that the user has entered in the **Frontend**. Based on this, the **NLP** tries to answer this question: What does the user want? A location (`query_object="place"`), a route (`query_object="route"`) or an elevation (`query_object="elevation"`)? Or even something else? In the latter case, the **NLP** would have to be adjusted accordingly. Let's call this new `query_object="example_query_object"`.
 
-First: Adjust the **NLP** and make sure, the new _query_object_ will be forwarded to **Backend**. This page will not include an instruction for this.
+> Note: You should adjust the **NLP** first and make sure, the new _query_object_ will be forwarded to **Backend**. Otherwise the Backend-side-implementation of a new query_object will be useless. This page will not include an instruction for NLP-side-implemenation.
 
 Second: Adjust the Backend:
 
