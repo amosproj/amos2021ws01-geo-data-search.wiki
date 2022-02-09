@@ -1,6 +1,6 @@
 Overview:
 * [General Backend Architecture](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/#general-backend-architecture)
-    * [API's]/https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/apis)
+    * [API's](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design/apis)
     * [User queries](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#user-queries)
     * [Version request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#version-request)
     * [KML-file request](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Backend-Design#kml-file-request)
