@@ -1,1 +1,4 @@
-List of known bugs
+## NLP Component
+- some locations are ignored -> a) Check if spaCy model found a location that our model ignores and add this location to the `Query` object, b) check whether there is a better model for finding locations than the small german model provided by spaCy (but see [#208](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/208)) 
+- for "Route von Berlin mit einer Länge von 20Km" NLP does not find a length -> set units to lowercase when checking whether they match to a unit defined in the chatette file 
+- "INNSBRUCK" is not recognized as city, but "Innsbruck" in general is recognized -> handle spelling mistakes better (use Levenshtein distance more often) and check whether the user e.g. capitalized to often (e.g. transform string from "INNSBRUCK" to "Innsbruck")
