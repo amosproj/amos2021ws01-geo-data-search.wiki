@@ -1,11 +1,12 @@
-This little documentation will help you to define a new _query_object_ in the **Backend**.
+This little documentation will help you to define a new _query_object_ in the components **NLP** and **Backend**.
 
 What do we need a _query_object_ for? The **NLP** evaluates the query that the user has entered in the **Frontend**. Based on this, the **NLP** tries to answer this question: What does the user want? A location (`query_object="place"`), a route (`query_object="route"`) or an elevation (`query_object="elevation"`)? Or even something else? In the latter case, the **NLP** would have to be adjusted accordingly.
+
+For this example we will add the purpose to look for Restaurants: `query_object="restaurants"`. Please note, that in backend, we use `queryObject` wihtout underscore due to Java naming conventions.
 
 > Note: You should adjust the **NLP** first and make sure, the new _query_object_ will be forwarded to **Backend**. Otherwise the Backend-side-implementation of a new query_object will be useless.
 
 # First: Adjust the NLP Component
-The example for adding a new `query_object` to the NLP Component will assume, that we want to add a `query_object` called "restaurants".
 
  1. Add your `query_object` to `src/nlp/src/models/data/chatette_slots/queryObject.chatette` (see [current version on main branch](https://raw.githubusercontent.com/amosproj/amos2021ws01-geo-data-search/main/src/nlp/src/models/data/chatette-slots/queryObject.chatette) for reference).
 
@@ -48,7 +49,7 @@ Choose a number of sentences that should be generated (here, Chatette will gener
 
 # Second: Adjust the Backend
 
-Define a new field `query_object` in `backend.responses.NlpQueryResponse`:
+Define a new field for the _queryObject_ in `backend.responses.NlpQueryResponse`:
 ```Java
 public class NlpQueryResponse{
 
@@ -59,7 +60,7 @@ public class NlpQueryResponse{
 ```
 
 
-You also have to adjust which API should be used when receiving such an _query_object_ from **NLP**. Take a look into the `helpers.ApiSelectionHelper`:
+You also have to adjust which API should be used when receiving such an _queryObject_ from **NLP**. Take a look into the `helpers.ApiSelectionHelper`:
 
 We have implemented a method, which will decide on which API to use based on the type of query entered by the user:
 ```Java
