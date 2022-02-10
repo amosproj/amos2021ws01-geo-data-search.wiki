@@ -42,9 +42,7 @@ Choose a number of sentences that should be generated (here, Chatette will gener
 
 2.3. Delete currently used model by deleting the training folder (`src/nlp/src/models/training`)
 
-2.4. Generate new dataset and train a new model
-
-Either rebuild the docker container or run the `src/nlp/src/main.py` script with Python3. 
+2.4. Generate new dataset and train a new model: Either rebuild the docker container or run the `src/nlp/src/main.py` script with Python3. 
 
 
 
