@@ -11,7 +11,8 @@
 
 ## NLP Component and Backend
 - extract curve attributes from user request ([#241](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/241)) and implement logic for requesting APIs (see [#212](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/212)) ([#180](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/180))
-- extract speed limits from user query and implement logic for requesting APIs
+- extract speed limits (or whether there should not be a speed limit) from user query and implement logic for requesting APIs in Backend
+- extract number of lanes from the user query implement logic for requesting APIs in Backend
 - extract coordinates from user query and be able to send them to external APIs
 - be able to search for "Straßensegmente" (maybe add new query_object for that task, see [Documentation](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Adding-a-new-QUERY_OBJECT) for that) and request external API
 - extract minimum/maximum gradient of a route from the user request and implement the logic in Backend
