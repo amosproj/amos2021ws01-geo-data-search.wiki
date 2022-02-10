@@ -16,6 +16,7 @@ This page gives an overview of how to use the Geo Data Search application after 
 ### Tips for better results
 #### General
 - Check input for spelling errors (even capitalization or lower case of the first letter of a word can have an impact)
+- use synonyms if possible
 - see [list with known bugs](https://github.com/amosproj/amos2021ws01-geo-data-search/wiki/Known-Bugs) to bypass some errors
 
 #### Lengths and Heights
