@@ -1,4 +1,8 @@
+## Backend
+- Routes that contain ferries (e.g. the request "Route von Malaga nach Rabat") show correct route, but too many start and end points -> the type of point that is sent to Frontend should be checked for this case
+
 ## NLP Component
 - some locations are ignored -> a) Check if spaCy model found a location that our model ignores and add this location to the `Query` object, b) check whether there is a better model for finding locations than the small german model provided by spaCy (but see [#208](https://github.com/amosproj/amos2021ws01-geo-data-search/issues/208)) 
 - for "Route von Berlin mit einer Länge von 20Km" NLP does not find a length -> set units to lowercase when checking whether they match to a unit defined in the chatette file 
 - "INNSBRUCK" is not recognized as city, but "Innsbruck" in general is recognized -> handle spelling mistakes better (use Levenshtein distance more often) and check whether the user e.g. capitalized to often (e.g. transform string from "INNSBRUCK" to "Innsbruck")
+- "Such für mich eine Route von Prag nach Venedig mit Mautstraßen" finds a route from Mautstraßen to Venedig -> it should be considered, whether locations should be extracted _after_ finding other features by fuzzy search. With the help of the dependency analysis by spaCy, the word that refers to the feature (here "Mautstraßen") could be deleted from the query with the next related words before searching for locations, so "Gifhorn nach Wolfsburg ohne Maut aber mit Ladesäulen" could be transformed to "Gifhorn nach Wolfsburg ohne Maut" and then to "Gifhorn nach Wolfsburg" 
