@@ -2,7 +2,7 @@ This little documentation will help you to define a new _query_object_ in the co
 
 What do we need a _query_object_ for? The **NLP** evaluates the query that the user has entered in the **Frontend**. Based on this, the **NLP** tries to answer this question: What does the user want? A location (`query_object="place"`), a route (`query_object="route"`) or an elevation (`query_object="elevation"`)? Or even something else? In the latter case, the **NLP** would have to be adjusted accordingly.
 
-For this example we will add the purpose to look for Restaurants: `query_object="restaurants"`. Please note, that in backend, we use `queryObject` wihtout underscore due to Java naming conventions.
+For this example we will add the purpose to look for Restaurants: `query_object="restaurants"`. Please note, that in backend, we use `queryObject` without underscore due to Java naming conventions.
 
 > Note: You should adjust the **NLP** first and make sure, the new _query_object_ will be forwarded to **Backend**. Otherwise the Backend-side-implementation of a new query_object will be useless.
 
